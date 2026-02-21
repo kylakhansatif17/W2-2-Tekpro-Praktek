@@ -1,7 +1,7 @@
 package id.ac.polban.employee.model;
 
 public class Employee {
-
+ 
     private static int nextId = 1;
 
     private int id;
